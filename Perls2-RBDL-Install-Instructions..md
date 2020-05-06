@@ -1,4 +1,5 @@
 ## Install instructions for rbdl with perls2. 
+*Note* it is recommended to upgrade to the latest version of CMake (3.17) though it should work all the way back to 3.12.04
 
 #### 0. If you haven't already, create a python 3.6 virtual environment and source it.
 `virtualenv -p python3.6 p2env`
