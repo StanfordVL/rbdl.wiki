@@ -1,6 +1,21 @@
 ## Install instructions for rbdl with perls2. 
 *Note* it is recommended to upgrade to the latest version of CMake (3.17) though it should work all the way back to 3.12.04
 
+### For Ubuntu:
+1. If you have an existing cmake (try `cmake --version`). 
+`sudo apt-get remove cmake`
+2. sudo apt-get install cmake
+3. Check the version is 3.17.02
+### For Mac OS X
+
+1. If you have an existing cmake installed with brew (try `cmake --version`). 
+`brew uninstall cmake`
+
+2. Install cmake.
+`brew install cmake`
+
+3. Check the version is 3.17.02 with `cmake --version`.
+
 #### 0. If you haven't already, create a python 3.6 virtual environment and source it.
 `virtualenv -p python3.6 p2env`
 
