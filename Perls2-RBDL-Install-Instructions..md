@@ -1,0 +1,39 @@
+# Install instructions for rbdl with perls2. 
+
+## 0. If you haven't already, create a python 3.6 virtual environment and source it.
+`virtualenv -p python3.6 p2env`
+
+`source ~/p2env/bin/activate`
+
+## 1. Make a note of your virtual environment's folder path
+   e.g. `/home/rohunk/p2env/`
+
+## 2. Install numpy on your virtual environment (It's required for RBDL installation.)
+`pip install numpy`
+
+### 3. Install eigen3 
+Eigen library is used for matrix operations. Follow the instructions [here](https://eigen.tuxfamily.org/dox/GettingStarted.html). You should only have to download and extract the archive. The most recent Eigen3 library 3.3.7 is suggested.  
+
+### 3. Clone the RBDL repo.
+`git clone https://github.com/StanfordVL/rbdl`
+
+## 4. Change to rbdl directory and create and enter the build folder
+`cd ~/rbdl; mkdir build; cd build`
+
+## 5. Use CMake to build the install files. Substitute `/path/to/venv` with the path you noted in Step 1. 
+
+`cmake -D CMAKE_BUILD_TYPE=Release -D RBDL_BUILD_ADDON_URDFREADER=ON -D RBDL_BUILD_PYTHON_WRAPPER=ON -D CMAKE_INSTALL_PREFIX:PATH=/path/to/venv ../`
+
+## 6. Make and install the build. 
+`make -j; make install`
+
+## Verify the install.
+### 1. Source your virtual environment.
+`source venv/bin/activate`
+
+### 2. Start python
+`python`
+
+### 3. Try importing rbdl. 
+`import rbdl`
+
