@@ -27,7 +27,7 @@
 `virtualenv -p python3.7 perls2env`
 
 `source ~/perls2env/bin/activate`
-#### 
+### For all installs. 
 
 #### 1. Make a note of your virtual environment's folder path
    e.g. `/home/rohunk/perls2env/`
