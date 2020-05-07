@@ -3,9 +3,7 @@
 
 **NOTE:  For Ubuntu users, use a python3.6 environment**
 
-**NOTE: For Mac OSX users, use a python3.7 environment**
-
-### For Ubuntu:
+### For Ubuntu 16.04:
 1. If you have an existing cmake (try `cmake --version`). 
 `sudo apt-get remove cmake`
 2. `sudo apt-get install cmake`
@@ -13,20 +11,6 @@
 4. If you haven't already, create a python 3.6 virtual environment and source it.
 `virtualenv -p python3.6 perls2env`
 
-
-### For Mac OS X
-
-1. If you have an existing cmake installed with brew (try `cmake --version`). 
-`brew uninstall cmake`
-
-2. Install cmake.
-`brew install cmake`
-
-3. Check the version is 3.17.02 with `cmake --version`.
-4. If you haven't already, create a python 3.7 virtual environment and source it.
-`virtualenv -p python3.7 perls2env`
-
-`source ~/perls2env/bin/activate`
 ### For all installs. 
 
 #### 1. Make a note of your virtual environment's folder path
@@ -69,4 +53,4 @@ Check out the branch `macosx`
 CMake is unable to find the numpy library in your virtual environment. Check `venv/lib/python3.6/` to see if numpy is installed. 
 
 #### ImportError 'rbdl' module not found. 
-This might be an issue with where your rbdl.so file got placed in the virtualenv directory.  `cd venv/lib/python3.7` and you should see `rbdl.so` and so on. If not, a manual fix is `cp ~/rbdl/build/python/rbdl.so ~/venv/lib/python3.7/rbdl.so`
+This might be an issue with where your rbdl.so file got placed in the virtualenv directory.  `cd venv/lib/python3.6` and you should see `rbdl.so` and so on. If not, a manual fix is `cp ~/rbdl/build/python/rbdl.so ~/venv/lib/python3.6/rbdl.so`
