@@ -1,11 +1,16 @@
 ## Install instructions for rbdl with perls2. 
 *Note* it is recommended to upgrade to the latest version of CMake (3.17) though it should work all the way back to 3.12.04
+*NOTE:  For Ubuntu users, use a python3.6 environment*
+*NOTE: For Mac OSX users, use a python3.7 environment*
 
 ### For Ubuntu:
 1. If you have an existing cmake (try `cmake --version`). 
 `sudo apt-get remove cmake`
 2. `sudo apt-get install cmake`
 3. Check the version is 3.17.02
+4. If you haven't already, create a python 3.6 virtual environment and source it.
+`virtualenv -p python3.6 perls2env`
+
 
 ### For Mac OS X
 
@@ -16,11 +21,11 @@
 `brew install cmake`
 
 3. Check the version is 3.17.02 with `cmake --version`.
-
-#### 0. If you haven't already, create a python 3.7 virtual environment and source it.
+4. If you haven't already, create a python 3.7 virtual environment and source it.
 `virtualenv -p python3.7 perls2env`
 
 `source ~/perls2env/bin/activate`
+#### 
 
 #### 1. Make a note of your virtual environment's folder path
    e.g. `/home/rohunk/perls2env/`
@@ -33,6 +38,9 @@ Eigen library is used for matrix operations. Follow the instructions [here](http
 
 #### 4. Clone the RBDL repo.
 `git clone https://github.com/StanfordVL/rbdl`
+##### Mac OS X users. 
+Check out the branch `macosx`
+`git checkout macosx`
 
 #### 5. Change to rbdl directory and create and enter the build folder
 `cd ~/rbdl; mkdir build; cd build`
