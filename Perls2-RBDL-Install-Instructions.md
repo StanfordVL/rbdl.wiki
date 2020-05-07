@@ -17,8 +17,8 @@
 
 3. Check the version is 3.17.02 with `cmake --version`.
 
-#### 0. If you haven't already, create a python 3.6 virtual environment and source it.
-`virtualenv -p python3.6 p2env`
+#### 0. If you haven't already, create a python 3.7 virtual environment and source it.
+`virtualenv -p python3.7 p2env`
 
 `source ~/p2env/bin/activate`
 
@@ -59,4 +59,4 @@ Eigen library is used for matrix operations. Follow the instructions [here](http
 CMake is unable to find the numpy library in your virtual environment. Check `venv/lib/python3.6/` to see if numpy is installed. 
 
 #### ImportError 'rbdl' module not found. 
-This might be an issue with where your rbdl.so file got placed in the virtualenv directory.  `cd venv/lib/python3.6` and you should see `rbdl.so` and so on. If not, a manual fix is `cp ~/rbdl/build/python/rbdl.so ~/venv/lib/python3.6/rbdl.so`
+This might be an issue with where your rbdl.so file got placed in the virtualenv directory.  `cd venv/lib/python3.7` and you should see `rbdl.so` and so on. If not, a manual fix is `cp ~/rbdl/build/python/rbdl.so ~/venv/lib/python3.7/rbdl.so`
