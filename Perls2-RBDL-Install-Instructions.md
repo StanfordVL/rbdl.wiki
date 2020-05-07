@@ -4,8 +4,9 @@
 ### For Ubuntu:
 1. If you have an existing cmake (try `cmake --version`). 
 `sudo apt-get remove cmake`
-2. sudo apt-get install cmake
+2. `sudo apt-get install cmake`
 3. Check the version is 3.17.02
+
 ### For Mac OS X
 
 1. If you have an existing cmake installed with brew (try `cmake --version`). 
