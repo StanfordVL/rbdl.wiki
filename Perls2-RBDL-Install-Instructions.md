@@ -1,7 +1,7 @@
 ## Install instructions for rbdl with perls2. 
 *Note* it is recommended to upgrade to the latest version of CMake (3.17) though it should work all the way back to 3.12.04
-*NOTE:  For Ubuntu users, use a python3.6 environment*
-*NOTE: For Mac OSX users, use a python3.7 environment*
+**NOTE:  For Ubuntu users, use a python3.6 environment**
+**NOTE: For Mac OSX users, use a python3.7 environment**
 
 ### For Ubuntu:
 1. If you have an existing cmake (try `cmake --version`). 
