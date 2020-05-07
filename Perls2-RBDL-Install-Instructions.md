@@ -18,12 +18,12 @@
 3. Check the version is 3.17.02 with `cmake --version`.
 
 #### 0. If you haven't already, create a python 3.7 virtual environment and source it.
-`virtualenv -p python3.7 p2env`
+`virtualenv -p python3.7 perls2env`
 
-`source ~/p2env/bin/activate`
+`source ~/perls2env/bin/activate`
 
 #### 1. Make a note of your virtual environment's folder path
-   e.g. `/home/rohunk/p2env/`
+   e.g. `/home/rohunk/perls2env/`
 
 #### 2. Install numpy on your virtual environment (It's required for RBDL installation.)
 `pip install numpy`
@@ -46,7 +46,7 @@ Eigen library is used for matrix operations. Follow the instructions [here](http
 
 ## Verify the install.
 #### 1. Source your virtual environment.
-`source venv/bin/activate`
+`source perls2env/bin/activate`
 
 #### 2. Start python
 `python`
