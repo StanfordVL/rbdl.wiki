@@ -1,5 +1,6 @@
-Perls2 instructions for mac osx
+
 **NOTE: For Mac OSX users, use a python3.7 environment**
+
 ### For Mac OS X
 
 1. If you have an existing cmake installed with brew (try `cmake --version`). 
