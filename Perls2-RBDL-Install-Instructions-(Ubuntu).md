@@ -21,6 +21,7 @@
 
 #### 3. Install eigen3 
 Eigen library is used for matrix operations. Follow the instructions [here](https://eigen.tuxfamily.org/dox/GettingStarted.html). You should only have to download and extract the archive. The most recent Eigen3 library 3.3.7 is suggested.  
+**Shortcut** Download and extract the tar file found [here] http://bitbucket.org/eigen/eigen/get/3.3.7.tar.bz2
 
 #### 4. Clone the RBDL repo.
 `git clone https://github.com/StanfordVL/rbdl`
